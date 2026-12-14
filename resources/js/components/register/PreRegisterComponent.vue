@@ -469,6 +469,11 @@
          <!-- MENSAJE CONSIDERACIONES -->
          <b-modal v-model="modalConsider" size="lg" hide-footer>
             <template #modal-title><b>IMPORTANTE</b></template>
+            <b-alert variant="warning" show>
+                <p><b>AVISO DE MANTENIMIENTO PROGRAMADO</b></p>
+                <p>Se comunica a todos los usuarios que, con el objetivo de optimizar nuestros servicios, la plataforma entrará en un periodo de mantenimiento del 19 de diciembre de 2026 al 3 de enero de 2027.</p>
+                <p>El servicio se restablecerá de manera habitual el próximo 4 de enero. Agradecemos su valiosa comprensión.</p>
+            </b-alert>
             <h6><b>ANTES DE REALIZAR TU REGISTRO TOMA EN CUENTA LO SIGUIENTE:</b></h6><hr>
             <div v-if="checkCIE == null" class="mb-3">
                 <label><b>¿CUENTAS CON REFERENCIA CIE?</b></label>

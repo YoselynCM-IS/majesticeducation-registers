@@ -5995,6 +5995,11 @@ __webpack_require__.r(__webpack_exports__);
 //
 //
 //
+//
+//
+//
+//
+//
 // OMEGA BOOK
 // BANCOMER: 0172427206
 // BANCOMER: 012180001724272063
@@ -104332,6 +104337,22 @@ var render = function() {
         },
         [
           _vm._v(" "),
+          _c("b-alert", { attrs: { variant: "warning", show: "" } }, [
+            _c("p", [_c("b", [_vm._v("AVISO DE MANTENIMIENTO PROGRAMADO")])]),
+            _vm._v(" "),
+            _c("p", [
+              _vm._v(
+                "Se comunica a todos los usuarios que, con el objetivo de optimizar nuestros servicios, la plataforma entrará en un periodo de mantenimiento del 19 de diciembre de 2026 al 3 de enero de 2027."
+              )
+            ]),
+            _vm._v(" "),
+            _c("p", [
+              _vm._v(
+                "El servicio se restablecerá de manera habitual el próximo 4 de enero. Agradecemos su valiosa comprensión."
+              )
+            ])
+          ]),
+          _vm._v(" "),
           _c("h6", [
             _c("b", [
               _vm._v(
@@ -104477,7 +104498,8 @@ var render = function() {
                 1
               )
             : _vm._e()
-        ]
+        ],
+        1
       )
     ],
     1
